@@ -1,0 +1,76 @@
+{
+  "class": "grade-5-2026",
+  "date": "2026-08-24",
+  "school_week": 2,
+  "module": {
+    "id": "m1",
+    "title": "Me, my family and friends",
+    "week_in_module": 2,
+    "of": 12
+  },
+  "phase": "new_input",
+  "pace_factor": 0.8,
+  "pace_reason": "2 lessons behind the planned calendar position — narrowed this lesson to Simple Present statements only; question forms deferred to next lesson",
+  "focus_competences": [
+    {
+      "id": "fk.g.simple_present",
+      "topic": "Simple Present — statements",
+      "mode": [
+        "introduce",
+        "produce"
+      ]
+    },
+    {
+      "id": "fk.w.introduce_self",
+      "topic": "Self-introduction phrases",
+      "mode": [
+        "introduce",
+        "produce"
+      ]
+    },
+    {
+      "id": "fk.k.hoer.1",
+      "topic": "Listening: understand short familiar texts",
+      "mode": [
+        "understand"
+      ]
+    },
+    {
+      "id": "fk.k.sprechen.1",
+      "topic": "Speaking: simple personal information",
+      "mode": [
+        "produce"
+      ]
+    }
+  ],
+  "content_field": {
+    "id": "c.personal.family_friends",
+    "text": "Personal information, family and friends"
+  },
+  "text_types": [
+    "personal introduction",
+    "short descriptive paragraph"
+  ],
+  "milestone_context": {
+    "next": "test",
+    "in_slots": 28,
+    "assesses": [
+      "fk.g.simple_present",
+      "fk.w.introduce_self"
+    ]
+  },
+  "prior_covered": [
+    "fk.w.introduce_self",
+    "fk.g.numbers",
+    "fk.g.sentence_forms"
+  ],
+  "cefr_target": "A1",
+  "known_vocab_ref": "grade-5-2026@m1",
+  "textbook_refs": [],
+  "suggested_exercise_types": [
+    "gap_fill",
+    "reorder",
+    "error_correction"
+  ],
+  "curriculum_ref": "sa-sek-en-2019.5-6"
+}

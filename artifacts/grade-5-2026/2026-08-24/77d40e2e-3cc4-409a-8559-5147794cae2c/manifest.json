@@ -1,0 +1,126 @@
+{
+  "class": "grade-5-2026",
+  "date": "2026-08-24",
+  "materials": [
+    {
+      "file": "materials/reading_text-this-is-tom.html",
+      "type": "reading_text",
+      "title": "This is Tom",
+      "competenceIds": [
+        "fk.g.simple_present",
+        "fk.w.introduce_self",
+        "fk.k.hoer.1",
+        "fk.k.sprechen.1"
+      ],
+      "depth": "introduced",
+      "contentText": [
+        "Hi! My name is Tom. I am eleven years old. I live in Hamburg. I come from Germany.\n\nI have a sister. Her name is Anna. She is nine years old. She likes cats. I like football. My favourite colour is blue."
+      ],
+      "createdAt": "2026-08-14T18:10:28.351Z"
+    },
+    {
+      "file": "materials/grammar_intro-simple-present-statements.html",
+      "type": "grammar_intro",
+      "title": "Simple Present — statements",
+      "competenceIds": [
+        "fk.g.simple_present",
+        "fk.w.introduce_self",
+        "fk.k.hoer.1",
+        "fk.k.sprechen.1"
+      ],
+      "depth": "introduced",
+      "contentText": [
+        "Use the Simple Present to talk about facts and things that are always true — for example, where you live, what you like, or how old you are.\n\nThe verb changes depending on WHO you are talking about:\n• I, you, we, they → use the base verb: I live, we come, they like\n• He, she, it → add -s to the verb: she lives, he comes, it likes\n\nThe verb \"be\" is special — it does not follow this rule:\n• I am / you are / he, she, it is / we, they are\n\nWatch out! In German, all nouns start with a capital letter. In English, only names and places do. Write \"my sister\", not \"my Sister\".",
+        "She likes football.",
+        "He lives in Germany.",
+        "My brother is twelve years old.",
+        "My family comes from Hamburg."
+      ],
+      "createdAt": "2026-08-14T18:10:30.421Z"
+    },
+    {
+      "file": "materials/gap_fill-simple-present-fill-in-the-verb.html",
+      "type": "gap_fill",
+      "title": "Simple Present — Fill in the verb",
+      "competenceIds": [
+        "fk.g.simple_present"
+      ],
+      "depth": "practiced",
+      "contentText": [
+        "I ___ ten years old.",
+        "am",
+        "be",
+        "My sister ___ cats.",
+        "loves",
+        "love",
+        "We ___ from Germany.",
+        "come",
+        "come",
+        "He ___ in a big city.",
+        "lives",
+        "live",
+        "My parents ___ very nice.",
+        "are",
+        "be",
+        "She ___ football.",
+        "likes",
+        "like"
+      ],
+      "createdAt": "2026-08-14T18:12:13.015Z"
+    },
+    {
+      "file": "materials/reorder-simple-present-put-the-sentence-in-order.html",
+      "type": "reorder",
+      "title": "Simple Present — Put the sentence in order",
+      "competenceIds": [
+        "fk.g.sentence_forms",
+        "fk.g.simple_present"
+      ],
+      "depth": "practiced",
+      "contentText": [
+        "My",
+        "name",
+        "is",
+        "Tom.",
+        "I",
+        "am",
+        "eleven",
+        "years",
+        "old.",
+        "She",
+        "lives",
+        "in",
+        "London.",
+        "My",
+        "brother",
+        "likes",
+        "football.",
+        "We",
+        "come",
+        "from",
+        "Germany."
+      ],
+      "createdAt": "2026-08-14T18:12:15.044Z"
+    },
+    {
+      "file": "materials/error_correction-simple-present-find-the-mistake.html",
+      "type": "error_correction",
+      "title": "Simple Present — Find the mistake",
+      "competenceIds": [
+        "fk.g.simple_present"
+      ],
+      "depth": "practiced",
+      "contentText": [
+        "She like cats.",
+        "She likes cats.",
+        "I is ten years old.",
+        "I am ten years old.",
+        "My Brother is twelve.",
+        "My brother is twelve.",
+        "My father live in Berlin.",
+        "My father lives in Berlin."
+      ],
+      "createdAt": "2026-08-14T18:12:16.825Z"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "class": "grade-5-2026",
+  "date": "2026-08-24",
+  "objectives": [
+    "Pupils can say who they are, where they live, and what they like using Simple Present statements.",
+    "Pupils can use the correct verb form for I/you/we/they and he/she/it (including the third-person -s).",
+    "Pupils can write a short self-introduction of 4–5 sentences."
+  ],
+  "stages": [
+    {
+      "name": "Opening — retrieval and learning intention",
+      "durationMinutes": 9,
+      "purpose": "Activate family and number vocabulary from Week 1 and tell pupils clearly what they will be able to do by the end of this lesson.",
+      "procedure": [
+        {
+          "kind": "teacher_intro",
+          "text": "Display family member flashcards and number cards (1–20) on the board or hold them up one at a time."
+        },
+        {
+          "kind": "pupil_work",
+          "text": "Quick-fire recall: teacher points to a card, pupils call out the English word. Mix family members, numbers, and colours. Fast pace — this is retrieval, not new teaching.",
+          "durationMinutes": 4
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Bridge (speak aloud): \"Last week you learned words for your family and how to count. Today we'll put those words into English sentences. Instead of just saying 'sister', you'll say: My sister is twelve years old.\""
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Write on the board and read aloud together: \"I can introduce myself in English using sentences.\" Leave it visible for the whole lesson."
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Distribute the reading text \"This is Tom\"."
+        }
+      ],
+      "materialRefs": []
+    },
+    {
+      "name": "Input — reading a model text",
+      "durationMinutes": 10,
+      "purpose": "Give pupils a model of Simple Present statements in context before the rule is stated explicitly, so the grammar explanation connects to something they have already seen and heard.",
+      "procedure": [
+        {
+          "kind": "teacher_intro",
+          "text": "Read \"This is Tom\" aloud at a natural pace while pupils follow on the sheet. Use the read-aloud button if available."
+        },
+        {
+          "kind": "pupil_work",
+          "text": "Pupils re-read silently. Task: underline any verb (action word) you can find in the text.",
+          "durationMinutes": 3
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Pupils call out the verbs they found; teacher circles them on the board. Draw attention to the contrast: \"I like\" vs. \"She likes\" — point to the -s and say it clearly."
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Show the grammar card \"Simple Present — statements\". Read the rule together. Say aloud: \"In German, every noun starts with a capital letter — in English, only names and places do. Write 'my sister', not 'my Sister'.\""
+        }
+      ],
+      "materialRefs": [
+        "materials/reading_text-this-is-tom.html",
+        "materials/grammar_intro-simple-present-statements.html"
+      ]
+    },
+    {
+      "name": "Guided practice — gap fill",
+      "durationMinutes": 10,
+      "purpose": "Practise choosing the correct Simple Present verb form in a fully supported context, with a complete word bank so attention stays on the grammar pattern rather than vocabulary retrieval.",
+      "procedure": [
+        {
+          "kind": "teacher_intro",
+          "text": "Show the gap fill exercise. Work through item 1 together on the board as a class — point back to the grammar card for support."
+        },
+        {
+          "kind": "pupil_work",
+          "text": "Pupils complete the gap fill (6 sentences, full word bank provided). Remind them: check the subject first, then choose the verb form.",
+          "durationMinutes": 6
+        },
+        {
+          "kind": "correction",
+          "text": "Teacher writes the correct answers on the board. Pupils self-check and correct in a different colour. Ask: \"Who got the -s right every time? Hands up.\""
+        }
+      ],
+      "materialRefs": []
+    },
+    {
+      "name": "Production — sentence reordering and self-introduction writing",
+      "durationMinutes": 11,
+      "purpose": "Move from recognition to guided and then independent production of Simple Present sentences, ending with pupils writing about themselves.",
+      "procedure": [
+        {
+          "kind": "pupil_work",
+          "text": "Pupils reorder 5 scrambled Simple Present sentences. No word bank — only the fragments are given. The grammar card remains visible.",
+          "durationMinutes": 4
+        },
+        {
+          "kind": "pupil_work",
+          "text": "Compare answers with the person next to you. If you disagree, check the grammar card together.",
+          "durationMinutes": 2
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Put the self-introduction frame on the board: \"My name is ___. I am ___ years old. I live in ___. I like ___. My ___ is/are ___.\" Read it through once together."
+        },
+        {
+          "kind": "pupil_work",
+          "text": "Each pupil writes 4–5 sentences introducing themselves using the frame. Encourage them to add one extra sentence not on the frame if they can.",
+          "durationMinutes": 4
+        }
+      ],
+      "materialRefs": []
+    },
+    {
+      "name": "Wrap-up — exit ticket",
+      "durationMinutes": 5,
+      "purpose": "Check whether pupils can apply the third-person -s independently before the next lesson, and give pupils a moment to recognise what they have learned.",
+      "procedure": [
+        {
+          "kind": "pupil_work",
+          "text": "Exit ticket: pupils write ONE sentence about a family member. No frame, no word bank. Examples shown on the board: \"My brother is…\" / \"My mum likes…\" Teacher collects these — they reveal who has internalised the -s rule.",
+          "durationMinutes": 3
+        },
+        {
+          "kind": "teacher_intro",
+          "text": "Read the \"I can...\" statement together again. Preview: \"Next lesson we'll learn how to ask questions in English — 'Do you like football?'\""
+        }
+      ],
+      "materialRefs": []
+    }
+  ],
+  "differentiationNotes": "Weaker pupils: keep the word bank visible on the desk during Stage 4 writing; sentence frame stays on the board during the exit ticket if needed. During the gap fill, pair with a stronger pupil for the last 2 items.\\n\\nStronger pupils: in Stage 4, write two extra sentences about a family member without using the frame. Attempt the exit ticket without glancing at the grammar card. If finished early, write a second exit ticket sentence about a different family member.",
+  "exercisePlan": [
+    "Gap fill (Band 1 — Supported): 6 sentences, full word bank. Pupils choose the correct Simple Present form of like, love, live, come from, be. [fk.g.simple_present]",
+    "Reorder (Band 2 — Guided): 5 scrambled Simple Present sentences. No word bank — fragments only. Tests sentence structure as well as verb form. [fk.g.sentence_forms, fk.g.simple_present]",
+    "Error correction (Band 3 — Independent): 4 sentences with one German transfer error each (missing third-person -s, wrong be-form, wrong capital letter). Error type given as A1 hint. [fk.g.simple_present]"
+  ]
+}
